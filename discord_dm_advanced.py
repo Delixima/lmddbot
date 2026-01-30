@@ -5,7 +5,7 @@ import json
 import os
 
 # Configuration
-TOKEN = 'VOTRE_TOKEN_BOT_ICI'
+TOKEN = 'MTQ2Njg3NTMyNTcxMDMzNjI5Mw.G21z7O.f6lXyeRrHNvExgnZKgUxpUhfZdjIAnoQ-DRn_Q'
 
 intents = discord.Intents.default()
 intents.members = True
